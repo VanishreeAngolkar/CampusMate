@@ -1,0 +1,341 @@
+
+/* =================================
+   CAMPUSMATE - MAIN STYLES
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f5fc;
+    color: #302b3d;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    background: #7661a8;
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    min-height: 100vh;
+}
+
+.logo {
+    font-size: 23px;
+    margin-bottom: 45px;
+    font-weight: 800;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    color: #eee9fa;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #a18dcf;
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    background: rgba(255,255,255,0.12);
+    padding: 18px;
+    border-radius: 14px;
+}
+
+.sidebar-bottom h3 {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.sidebar-bottom p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #eee9fa;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    padding: 30px 40px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    color: #777085;
+    font-size: 14px;
+}
+
+#menuToggle {
+    display: none;
+    background: #7661a8;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#currentDate {
+    font-weight: 600;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    background: linear-gradient(120deg, #e8e0fa, #f1eafa);
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+}
+
+.welcome > p:first-child {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #7661a8;
+    margin-bottom: 12px;
+}
+
+.welcome h1 {
+    font-size: 29px;
+    margin-bottom: 12px;
+    color: #44365f;
+}
+
+.welcome p:last-child {
+    font-size: 14px;
+    color: #766d86;
+}
+
+/* OVERVIEW CARDS */
+
+.overview h2,
+.panel h2 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.card {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(70, 50, 100, 0.05);
+    border: 1px solid #eee9f6;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(70, 50, 100, 0.1);
+}
+
+.card h3 {
+    color: #8068b5;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 12px;
+    color: #898294;
+}
+
+/* DASHBOARD PANELS */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 25px;
+}
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid #eee9f6;
+    box-shadow: 0 4px 18px rgba(70, 50, 100, 0.04);
+}
+
+.panel > p {
+    color: #898294;
+    font-size: 13px;
+}
+
+/* STUDY CHART */
+
+.study-bars {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 155px;
+    padding-top: 25px;
+    gap: 10px;
+}
+
+.study-bars > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+    justify-content: flex-end;
+}
+
+.study-bars span {
+    font-size: 11px;
+    color: #898294;
+}
+
+.bar {
+    width: 22px;
+    background: #a895d3;
+    border-radius: 7px 7px 2px 2px;
+    transition: 0.3s;
+}
+
+.bar:hover {
+    background: #7661a8;
+}
+
+/* ASSIGNMENTS */
+
+.assignment {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0edf5;
+}
+
+.assignment:last-child {
+    border-bottom: none;
+}
+
+.assignment h4 {
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.assignment p {
+    font-size: 11px;
+    color: #9991a5;
+}
+
+.assignment span {
+    background: #eee8fa;
+    color: #7661a8;
+    padding: 7px 10px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* TASK SECTION */
+
+.task-panel {
+    margin-bottom: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #9991a5;
+    font-size: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-content {
+        padding: 25px;
+    }
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        position: fixed;
+        left: -260px;
+        top: 0;
+        z-index: 100;
+        height: 100vh;
+        transition: left 0.3s;
+    }
+
+    .sidebar.open {
+        left: 0;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    #menuToggle {
+        display: block;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h1 {
+        font-size: 22px;
+    }
+
+    .stats-grid {
+        gap: 12px;
+    }
+
+    .card {
+        padding: 18px 14px;
+    }
+}

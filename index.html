@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusMate - Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+            <h2 class="logo">✿ CampusMate</h2>
+
+            <nav>
+                <a href="#dashboard" class="active">⌂ Dashboard</a>
+                <a href="#tasks">✓ My Tasks</a>
+                <a href="#planner">▦ Study Planner</a>
+                <a href="#assignments">▤ Assignments</a>
+                <a href="#notes">✎ My Notes</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <h3>Stay focused!</h3>
+                <p>Small steps every day lead to big achievements.</p>
+            </div>
+        </aside>
+
+        <main class="main-content" id="dashboard">
+
+            <header class="topbar">
+                <button id="menuToggle">☰</button>
+                <span>Student Dashboard</span>
+                <span id="currentDate"></span>
+            </header>
+
+            <section class="welcome">
+                <p>YOUR PERSONAL SPACE</p>
+                <h1>Welcome to CampusMate! ✨</h1>
+                <p>Let's make today productive. You've got this!</p>
+            </section>
+
+            <section class="overview">
+                <h2>Your Overview</h2>
+
+                <div class="stats-grid">
+                    <div class="card">
+                        <h3>12</h3>
+                        <p>Total Tasks</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>05</h3>
+                        <p>Pending Assignments</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>3.5 hrs</h3>
+                        <p>Study Hours</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>75%</h3>
+                        <p>Weekly Progress</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dashboard-grid">
+
+                <div class="panel" id="planner">
+                    <h2>Study Planner</h2>
+                    <p>Your weekly study progress</p>
+
+                    <div class="study-bars">
+                        <div><span>Mon</span><div class="bar" style="height:45px"></div></div>
+                        <div><span>Tue</span><div class="bar" style="height:75px"></div></div>
+                        <div><span>Wed</span><div class="bar" style="height:55px"></div></div>
+                        <div><span>Thu</span><div class="bar" style="height:100px"></div></div>
+                        <div><span>Fri</span><div class="bar" style="height:65px"></div></div>
+                        <div><span>Sat</span><div class="bar" style="height:35px"></div></div>
+                        <div><span>Sun</span><div class="bar" style="height:25px"></div></div>
+                    </div>
+                </div>
+
+                <div class="panel" id="assignments">
+                    <h2>Upcoming Assignments</h2>
+
+                    <div class="assignment">
+                        <div>
+                            <h4>Java Assignment</h4>
+                            <p>Object Oriented Programming</p>
+                        </div>
+                        <span>08 DEC</span>
+                    </div>
+
+                    <div class="assignment">
+                        <div>
+                            <h4>DBMS Project</h4>
+                            <p>Database Management</p>
+                        </div>
+                        <span>10 DEC</span>
+                    </div>
+
+                    <div class="assignment">
+                        <div>
+                            <h4>DS Preparation</h4>
+                            <p>Data Structures</p>
+                        </div>
+                        <span>12 DEC</span>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="panel task-panel" id="tasks">
+                <h2>Today's Focus ✨</h2>
+                <p>Make today count! Your task manager is coming soon.</p>
+            </section>
+
+            <footer>
+                <p>Made with ♥ | CampusMate Student Dashboard</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
