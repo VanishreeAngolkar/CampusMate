@@ -5,7 +5,6 @@
 
 
 // 1. DISPLAY TODAY'S DATE
-
 const dateElement = document.getElementById("currentDate");
 
 if (dateElement) {
